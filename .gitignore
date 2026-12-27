@@ -1,0 +1,45 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env*
+!frontend/.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.paddlex/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+next-env.d.ts
+
+# Runtime data, uploads, logs, and temp artifacts
+data/
+uploads/
+backend/data/
+backend/uploads/
+backend/records.json
+records.json
+preprocessed/
+output/
+scratch/
+_old/
+*.log
+.playwright-cli/
+*.tmp
+p*_*.png
+*results*.json
+
+# OS files
+.DS_Store
+Thumbs.db

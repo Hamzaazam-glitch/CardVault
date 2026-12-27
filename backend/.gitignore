@@ -1,0 +1,24 @@
+# Environments and secrets
+.env
+.env.*
+!.env.example
+
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.paddlex/
+
+# Local data, artifacts & logs
+uploads/
+preprocessed/
+output/
+records.json
+*results*.json
+*.log
+scratch/
+_old/
+
+# Raw sample images / personal data
+samples/
